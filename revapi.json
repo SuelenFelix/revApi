@@ -1,0 +1,22 @@
+{
+  "reporters": [
+    {
+      "type": "revapi-reporter-json",
+      "properties": {
+        "output": "target/revapi-report.json"
+      }
+    }
+  ],
+  "analyzers": [
+    "revapi.java.MissingClassesAnalyzer",
+    "revapi.java.AccessModifierAnalyzer",
+    "revapi.java.ClassChangesAnalyzer",
+    "revapi.java.MethodChangesAnalyzer",
+    "revapi.java.FieldChangesAnalyzer"
+  ],
+  "revapi.java.MissingClassesAnalyzer": { "behavior": "report" },
+  "revapi.java.AccessModifierAnalyzer": { "behavior": "report" },
+  "revapi.java.ClassChangesAnalyzer": { "behavior": "report" },
+  "revapi.java.MethodChangesAnalyzer": { "behavior": "report" },
+  "revapi.java.FieldChangesAnalyzer": { "behavior": "report" }
+}
